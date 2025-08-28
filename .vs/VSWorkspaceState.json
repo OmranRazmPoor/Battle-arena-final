@@ -2,13 +2,10 @@
   "ExpandedNodes": [
     "",
     "\\client",
-    "\\client\\public",
-    "\\client\\public\\assets",
     "\\client\\src",
     "\\client\\src\\game",
     "\\server",
     "\\server\\room"
   ],
-  "SelectedNode": "\\.gitignore",
   "PreviewInSolutionExplorer": false
 }
